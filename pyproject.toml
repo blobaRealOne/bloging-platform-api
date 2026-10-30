@@ -1,0 +1,7 @@
+[project]
+name = "bloging-platform-api-project"
+version = "0.1.0"
+description = "RESTful API for blogging platform."
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = []
